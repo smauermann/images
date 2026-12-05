@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=ghcr.io/openclaw/openclaw
-ARG OPENCLAW_VERSION=2026.12.2
+ARG OPENCLAW_VERSION=2026.12.3
 
 FROM ghcr.io/openclaw/openclaw:${OPENCLAW_VERSION}
 
